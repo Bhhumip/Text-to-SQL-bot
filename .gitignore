@@ -1,0 +1,9 @@
+# Ignore Maven build output
+target/
+
+# Ignore compiled class files
+*.class
+
+# Ignore IDE settings
+.idea/
+*.iml
